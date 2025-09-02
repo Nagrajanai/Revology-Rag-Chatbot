@@ -1,0 +1,798 @@
+{
+    "processed_files": {
+        "f6627d0f72c2b515177d6fcfd8641ff0": {
+            "file_id": "1JFQ7zo_oEEygd5gfU-iryuyUpdyccHx-",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Price Value Mapping.pptx",
+            "modified_time": "2024-12-20T06:38:37.649Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "3a04e520ea555f4c74ea4a5ffafca5d0": {
+            "file_id": "15LWCuNfaDpIbwcZL24_U8zDjn-wR3WAo",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Sales & Customer Growth Analytics Preview.pptx",
+            "modified_time": "2024-12-19T06:32:48.116Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "66a29b5620dc928dd1fa101f1512bbc8": {
+            "file_id": "1jSqjtW0msqZJ9wd7NFabtzC4lC2L_UbG",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Advanced Price Analytics Program.pptx",
+            "modified_time": "2024-12-19T06:31:58.438Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "150aaed8c3249c41104ba86d239d2114": {
+            "file_id": "1Xy4xPYNSUoM2OAPSl2JoUFwT5H4FQfoC",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Volume Hurdles and Strategic Implications.pptx",
+            "modified_time": "2025-01-08T10:18:16.774Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "dee7c93355c115b070fab4ace3401474": {
+            "file_id": "1orJzCvvYcCLlY_OqAIU7WsaXIwq958cq",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Shop Supplies Update.pptx",
+            "modified_time": "2024-12-19T06:30:58.636Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "741ee8dd47d5365756002a67d8eb34cb": {
+            "file_id": "1SIwzPrD_hceaAeojE_Lwpn5Rx9u5IgNI",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - AI for Sales & Marketing - Darden.pptx",
+            "modified_time": "2024-12-17T06:08:51.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "4319ba95c56bd87381c78855cb04f38d": {
+            "file_id": "1cfOZzDrDmDH7QghrmTDDlRcFsdXsBHLu",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - AI for Marketing  - Public.pptx",
+            "modified_time": "2024-12-17T06:08:50.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "f78f4ebe90c5d570004231e5df264adf": {
+            "file_id": "1pPP3wC1rrTNfUJCGT8c5VpLT5klzeqTi",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Pragmatic AI for Sales & Marketing.pptx",
+            "modified_time": "2024-12-17T06:08:50.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "865cd3b53dc9531aabcbd5d95e59c686": {
+            "file_id": "1g4059ubD43OWUJ_23HebI9fP9WpfYHXX",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - GCNA Promo Effectiveness Study.pptx",
+            "modified_time": "2024-12-17T06:08:49.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "e8b6bdbf1dacab3f4eed4761c2f37914": {
+            "file_id": "1nESGn0mffRfwDveMiIisqJ3wONqfS-sU",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Taking Charge of Your Advanced Revenue Growth Analytics - STL, MO.pptx",
+            "modified_time": "2024-12-17T06:08:49.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "9e18c02237e9d673876b88cb0cd4cde4": {
+            "file_id": "192E4M0qXnGkkArvmWF8CF_0liwUei4dT",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - In-Sourcing Revenue Growth Analytics.pptx",
+            "modified_time": "2024-12-17T06:08:49.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "c018b1a3430a84515e1684d5b1554e02": {
+            "file_id": "1yMilwI45FVaZptMUU233obbF5HZtQH3G",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Knowledge Graphs for RGM(1).pptx",
+            "modified_time": "2024-12-17T06:08:48.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "fa0e12c625c54c09003cc17deb84bc74": {
+            "file_id": "11HlsPoM6KutQi8uRuZihdMLbQedQVnTW",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Knowledge Graphs for RGM.pptx",
+            "modified_time": "2024-12-17T06:08:48.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "636b3c2557a10d6621eb8105eafb94ae": {
+            "file_id": "1d5rS486N20D-6E_tv2-bAeGBIiWorWdW",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Revenue Growth Analytics Maturity Study - LinkedIn.pptx.pptx",
+            "modified_time": "2024-12-17T06:08:47.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "b9cfb6652bc13a86513a0a81d0f1d199": {
+            "file_id": "1OiWX2HtjXzgRjy9wuDHZPHbtH9PoTTRv",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Revenue Growth Analytics Maturity Study - Final.pptx",
+            "modified_time": "2024-12-17T06:08:46.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "ba69dd3f600e2f40c6bc40c46b25eac6": {
+            "file_id": "1MTWhrpA28FwRUgrP-0cV-hfhtBV7uZr1",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Advanced Revenue Growth Management for Distributors.pptx",
+            "modified_time": "2024-12-17T06:08:46.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "ccb814a4040ab635ccc3fdfd2d5c9e0a": {
+            "file_id": "1siujKyfCQa1-NxXzFCG7Vlhiqpr7oApl",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Guide to Price Elasticity Modeling - Webinar.pptx",
+            "modified_time": "2024-12-17T06:08:45.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "67d7156996352e314fa4eea45cc791ff": {
+            "file_id": "1uWrB4P_A2Zi0ak_fSaBPPYKGoG6yTa0A",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Random Forest and Gradient Boosting.pptx",
+            "modified_time": "2024-12-17T06:08:45.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "2a6807c3f05ed00dc87c98700b154429": {
+            "file_id": "1kAcLaAygzNHzE-2im-mT7-IvVlefmDbp",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Advanced Revenue Growth Analytics Program - Custom.pptx",
+            "modified_time": "2024-12-17T06:08:44.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "add8a1fe737e736a25a35fe52ed77976": {
+            "file_id": "1FKPinvfwYna6FQ9dsm0p_J10rHVi7LGU",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Advanced Sales and Customer Analytics Program(1).pptx",
+            "modified_time": "2024-12-17T06:08:44.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "9bee2c8ecd67c6a1dee06e913f42defa": {
+            "file_id": "1rm4zyNXs2uifKzoXAh2eTapwfMfkfW8u",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - In-Sourcing Marketing Mix Modeling.pptx",
+            "modified_time": "2024-12-17T06:08:44.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "947929f834a9afc8112dd33eccd7e2d5": {
+            "file_id": "1Ar7koJMZvi8nYfs0acxTJCiB3BKlWz3r",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - EBITDA Catalyst - Maple Hill - Core Team Read-Out Nov 2024.pptx",
+            "modified_time": "2024-12-17T06:08:44.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "1c99aa1298697df9ce0ef11de3538188": {
+            "file_id": "1gOPkReLfAiVBnQpE7NScTXgPOLPmOwKy",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - RGA Maturity and In-Sourcing Capabilities.pptx",
+            "modified_time": "2024-12-17T06:08:43.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "54f6e7739f8f49f801607a6f48a9912d": {
+            "file_id": "1X70ngeXMMBUBP_D4intb0oI6yszcPuQp",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Advanced Sales and Customer Analytics Program.pptx",
+            "modified_time": "2024-12-17T06:08:43.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "cf628e93c0634c73d3407db7350ba157": {
+            "file_id": "1m8Kp-Zfm_yLMnHD1CtZhKz376VJHnLva",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Dynamic Pricing.pptx",
+            "modified_time": "2024-12-17T06:08:43.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "1f5917434272ba094126ae1664c9281c": {
+            "file_id": "17ePeG__YN7GcuwIhL7ZaiRWgRp_iyVYs",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Price Elasticity Modeling Guide - Movens.pptx",
+            "modified_time": "2024-12-17T06:08:43.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "3a6c03be36146d30b9efc237c8aa8a78": {
+            "file_id": "14MegXtKo-hzZeri93w-4E_phzz-dUJaj",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - HSUS MMM v2.pptx",
+            "modified_time": "2024-12-17T06:08:43.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "2243e4b35f07675f9bb8284fe29c695b": {
+            "file_id": "1TKBOaBEulG6wcW178zEcPAzoamPNoxaJ",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - AI for Marketing - Alexander Group.pptx",
+            "modified_time": "2024-12-17T06:08:42.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "ac47b779f1928d927f9f0749ae1d1d3e": {
+            "file_id": "1nfo5pxuPQiI6mYvRBbWNJm0TVqvmyMof",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Revology Analytics Intro - PE.pptx",
+            "modified_time": "2024-12-17T06:08:42.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "6adb003beb6f936554932f2253513290": {
+            "file_id": "1wEn6Rsb30yXfZ1qRvYaEJxMPAcQnjb48",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Revology Analytics Intro.pptx",
+            "modified_time": "2024-12-17T06:08:42.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "d7458a563855e2182d5d8de9a26146f0": {
+            "file_id": "1GcG3-On9YXJznVn_GVVhScFImmPMG7H2",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Smart Pricing for Auto Retailers - Webinar.pptx",
+            "modified_time": "2024-12-17T06:08:41.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "99f768a1c3b44910bf02a06907736e68": {
+            "file_id": "1uWMExDRHl2oB2wLSmeVTudRWpw8GPdfD",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Maturity Assessment and Blueprint for Pricing Excellence.pptx",
+            "modified_time": "2024-12-17T06:08:41.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "43a2536d31b5cee60601d9918d621ef5": {
+            "file_id": "150PhsUbw6YSLqxWrXU_eIcFmzshvZzoi",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - PVM - LI Post.pptx",
+            "modified_time": "2024-12-17T06:08:41.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "90cd98c3f0729e6b3aebf7d7c83ec0d9": {
+            "file_id": "1L1hHGac_xNdXQlumMEt0YbbOc1RavP8_",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - RA Webinar - ChatGPT Webinar.pptx",
+            "modified_time": "2024-12-17T06:08:41.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "6d5e798300abd1bea9c2211126d33301": {
+            "file_id": "1-wSz0H12zMVgJxXNav78eCdiLe94-5uA",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - RA Webinar - Marketing Mix Modeling.pptx",
+            "modified_time": "2024-12-17T06:08:41.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "5975198e95043ec8d46f7327c6ac342d": {
+            "file_id": "1hk1VXpEOUa9u7M5E8q1n_5o-yOlxfNdC",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - HSUS Pilot Update - 121923.pptx",
+            "modified_time": "2024-12-17T06:08:40.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "d028c49af1613ae58b055f685bb89c4e": {
+            "file_id": "1pXWYvKM4w97QxbFab9rKr9pMOMtl0t-r",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - HSUS MMM v1.pptx",
+            "modified_time": "2024-12-17T06:08:40.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "0cc27fa007b162569cd61169340501a0": {
+            "file_id": "1-ZFbi3uj_m66QiG53IhGI2yYpg3M-38K",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - GCNA Analytics - Initial Concept Discussion.pptx",
+            "modified_time": "2024-12-17T06:08:40.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "e792e66223b1cb7e2d184344a4a29a98": {
+            "file_id": "1Oz78HGVZDmDRNiR4QXgw2UrYnpAWb9R6",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - HSUS Marketing Analytics v02012024.pptx",
+            "modified_time": "2024-12-17T06:08:40.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "7c0cb0270d7122e8c04f2735993fedab": {
+            "file_id": "1wUrEFRH7WwU-wXp766jOBsxwiHRt1KkJ",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - HSUS Pilot Performance Summary.pptx",
+            "modified_time": "2024-12-17T06:08:40.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "f1836b319659ceb6a07cb094ff5fc699": {
+            "file_id": "15OhbLWYMh0KU0W02TbCTTo_P5DYpkFQa",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Marketing Mix Model Refresh.pptx",
+            "modified_time": "2024-12-17T06:08:40.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "d6e5ccdd29993f4eac9239c0b16c437b": {
+            "file_id": "1XZqcUj2oosVnWf_S-EMVOVtSX_D0hyb5",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - HS MMM Overview.pptx",
+            "modified_time": "2024-12-17T06:08:40.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "c3f748e2434eb008ec0d93702b24c5b4": {
+            "file_id": "1Gg_XTDmDat5-vMYB5oDYu3Kv12OJ5JeH",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Essentia Biz Deep Dive\u00a0 - Recommendations.pptx",
+            "modified_time": "2024-12-17T06:08:40.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "21236df16d8d56a410cc5ff596c94e15": {
+            "file_id": "1_bZNkXiJSl_z-yLY4oPEm7fNmmt5HUze",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - HSUS Analytics Workstream.pptx",
+            "modified_time": "2024-12-17T06:08:40.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "22b4fccc704ae866f29f1ccf306d0bac": {
+            "file_id": "1Hbls4K_W75wg07cL2MIzX71MkTURqAd-",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Essentia 1H Workstreams.pptx",
+            "modified_time": "2024-12-17T06:08:40.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "84f20624a64a0349aef1d542d8617afb": {
+            "file_id": "1GBecTFyeux8HicVJiUyabV6Ttc7ToK9H",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Content for Price Elasticity Whitepaper.pptx",
+            "modified_time": "2024-12-17T06:08:40.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "e14ec5d454e403bbf40121fe7920e0c4": {
+            "file_id": "1z4YVWs5_kuGLF8BW-z4HcQTZCb7e_172",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - GCNA Price Elasticity Study.pptx",
+            "modified_time": "2024-12-17T06:08:40.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "9d2f776488c1e9f7cd23e4459f123790": {
+            "file_id": "1BazoGeU6HFd9WbINWtag0X3lMRVrmXe9",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - HSUS MMM v3.pptx",
+            "modified_time": "2024-12-17T06:08:40.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "e0395dfb057e1731e561299a49f7ae32": {
+            "file_id": "1U8OPgs8RHQfjMkJtCY7Al5juoXLp5-Z4",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Marketing Mix Model Refresh - v1.pptx",
+            "modified_time": "2024-12-17T06:08:40.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "3ad197d3b18d7c2e3df8e15085ff79e8": {
+            "file_id": "1B5UUmfJEsdPg3MlOP7bbKP9jCdJJU7YU",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Brand Change Impact Analysis.pptx",
+            "modified_time": "2024-12-17T06:08:40.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "1317269ace1db29c50c24ea2e12b8a8a": {
+            "file_id": "18tCbgRdzfI9acS4tVIchp4yafCmNJCvI",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - HSUS MMM v4.pptx",
+            "modified_time": "2024-12-17T06:08:40.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "d201ebd3bff154c3c600a2f2c01f56e7": {
+            "file_id": "1T-oWQ7EnuL9Go8OGe64lVEU3RXEni0jO",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - GCNA Segment Summaries - Google Analytics.pptx",
+            "modified_time": "2024-12-17T06:08:40.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "417e338fadc4d803ac07164c69706522": {
+            "file_id": "1cTJgzBjUJ3ZRL1hQcqUyO7BW35xXW6tA",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Intro Taking Charge of Your Advanced Revenue Growth Analytics.pptx",
+            "modified_time": "2024-12-17T06:08:39.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "9bb75ce6283090283903f33693f01713": {
+            "file_id": "1RDwCqAZfPx2bxbMgivqiIIyTzZhLQsLn",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Building In-House Promotion Analytics Platforms.pptx",
+            "modified_time": "2024-12-17T06:08:39.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "7e79bf62635aeb90b134fa98d3d31782": {
+            "file_id": "1IJHsCliFFO6a_vACAhWrjO0fpr9Te2EH",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Guide to Marketing Mix Modeling.pptx",
+            "modified_time": "2024-12-17T06:08:39.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "5b6ca143eb68bb2c53adcbccfb3f6e91": {
+            "file_id": "1uwfO172eihzMBUKAJhEygInYsYUk8iY9",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Parts Matrix & Tires Quick Wins.pptx",
+            "modified_time": "2024-12-17T06:08:39.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "04ef1cc3e8c6c7a4de607c5030fb639d": {
+            "file_id": "1f6NxJD9vNbfDUPtmKzk-KutX7Sh6ETy5",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Modeling Price Elasticities.pptx",
+            "modified_time": "2024-12-17T06:08:39.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "0a41fb40b2e821a51a935a0f7bcc7844": {
+            "file_id": "1s1C-_Xr96SnMdeDBH2v0pKMWyURLAwXm",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Price Promotions and Consumer Behavior.pptx",
+            "modified_time": "2024-12-17T06:08:38.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "0e399c5e31fb9987b4a388d69728c56c": {
+            "file_id": "19LtRg5_nYRE3hPSizGvJbY3vno3AUfXu",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Prisoners Dilemma in Pricing.pptx",
+            "modified_time": "2024-12-17T06:08:38.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "296305156b8dec96376144abf01e85d2": {
+            "file_id": "1OR2TolUum2JPI7flGYU99sDHXxUlEnF3",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Revology Phase 1 Update - 04172024.pptx",
+            "modified_time": "2024-12-17T06:08:38.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "f580b501cd90c0354d891d1ffc976765": {
+            "file_id": "1MGem0Zhly6auA4iOrFGpiZP0Opw-PKr7",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Price Promotions and Market Effects.pptx",
+            "modified_time": "2024-12-17T06:08:38.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "159ef5549ef259b595be6d0aa968529b": {
+            "file_id": "1f4G6QpEHtAwJ9jqiJmApIo7ux4KOV-Ci",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Advanced RGA Program Schedule - Clorox.pptx",
+            "modified_time": "2024-12-17T06:08:38.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "295059fc9652e385a1de9193cdb66e37": {
+            "file_id": "1iJOhrxojjXBP4l0Y0FO5nPCqSal1hDJt",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Industry Profit Pools.pptx",
+            "modified_time": "2024-12-17T06:08:38.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "d3b5f89485520a977d47e29353d57b4b": {
+            "file_id": "19hMFI5umZ2xV3aFiNYNto2r4ouTa4XNt",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Sun Auto - Preliminary Improvement Levers.pptx",
+            "modified_time": "2024-12-17T06:08:38.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "71847c63a1e3becb9026943721741e7a": {
+            "file_id": "1188q-6RxtY0qVhB-ZChyvW6BVeY6GJkt",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - RA - Sun Auto - Pricing Research VW & Conjoint - Shop Supplies.pptx",
+            "modified_time": "2024-12-17T06:08:38.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "e735859f97ae51a3fcc3e52ff167fb46": {
+            "file_id": "13EUFY-DaiK9kIZehXKiUxHvjWQGVSUjG",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Revology Webinar Logos.pptx",
+            "modified_time": "2024-12-17T06:08:38.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "77f63a8853e84bc0ae803028e8eccaec": {
+            "file_id": "14-5OOUb0Nfq_f1errYVCw0ZE6Ih24xJ6",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - Double ML for Price Elasticities.pptx",
+            "modified_time": "2024-12-17T06:08:38.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "eaa32d0a7b81a0648395b2683d1ba593": {
+            "file_id": "1aEYGKoLEpHNkmzp03N4y98ERbsRGpY8P",
+            "gcp_path": "Revology RAG LLM/Key Revology Slides/Beautiful.ai - August Revology Webinar Client Logos.pptx",
+            "modified_time": "2024-12-17T06:08:38.000Z",
+            "parent_path": "Key Revology Slides"
+        },
+        "91004212ce0a91171ad19debf1720070": {
+            "file_id": "1KkKrNjSIg35DeB3dZiWU4hl_fT8_REs_",
+            "gcp_path": "Revology RAG LLM/Articles/how-retailers-can-improve-price-perception-profitably.pdf",
+            "modified_time": "2024-12-08T22:35:57.000Z",
+            "parent_path": "Articles"
+        },
+        "d097b6998270137178bf74295fbf726f": {
+            "file_id": "1bLU97CUiTKfvsi_SZMMQ2L_xUp0ZW2t9",
+            "gcp_path": "Revology RAG LLM/Articles/retails-outperformers-lessons-in-value-creation.pdf",
+            "modified_time": "2024-12-08T22:35:47.000Z",
+            "parent_path": "Articles"
+        },
+        "e8edbb7d44a9b2372db75c073b6399fa": {
+            "file_id": "16_yrqZtVVdKDVbNJol-eLszIQfeORR7D",
+            "gcp_path": "Revology RAG LLM/Articles/how-retailers-can-drive-profitable-growth-through-dynamic-pricing.pdf",
+            "modified_time": "2024-12-08T22:35:40.000Z",
+            "parent_path": "Articles"
+        },
+        "a0652881d4cc95e0f23d6cbc8a3c0cb4": {
+            "file_id": "1PEW5LwFpeHriZg2zKp119ErXXEQ5mulo",
+            "gcp_path": "Revology RAG LLM/Articles/hitting-the-mark-why-markdowns-matter-more-than-ever.pdf",
+            "modified_time": "2024-12-08T22:35:26.000Z",
+            "parent_path": "Articles"
+        },
+        "bfebed9b422181ccd7c06d4147dffc4d": {
+            "file_id": "1zwaAV39jag4I00btbDxIqN4BsouOylPI",
+            "gcp_path": "Revology RAG LLM/Articles/how-to-navigate-price-during-disinflationary-times.pdf",
+            "modified_time": "2024-12-08T22:35:15.000Z",
+            "parent_path": "Articles"
+        },
+        "a25ab41a5591da1e7310ebd9995894e6": {
+            "file_id": "1ViCk3r5QQoWfH3Yp1NR4fCHyQ96OlfjM",
+            "gcp_path": "Revology RAG LLM/Articles/pricing-and-promotions-the-analytics-opportunity.pdf",
+            "modified_time": "2024-12-08T22:35:06.000Z",
+            "parent_path": "Articles"
+        },
+        "1f83ecb8055601750c6e60f794c26f46": {
+            "file_id": "1lcLDNV7B9XemCWJnxXSh7-W3MCAWdpwL",
+            "gcp_path": "Revology RAG LLM/Articles/McK_A4_Pricing_Solutions_for_Retail_RGB_v2.pdf",
+            "modified_time": "2024-12-08T22:34:56.000Z",
+            "parent_path": "Articles"
+        },
+        "7534e4e71b1d9b82d2e575ac84aecac8": {
+            "file_id": "1kZBMi7vrDA0Xeo6w1DRcJ3UtAZer_5xy",
+            "gcp_path": "Revology RAG LLM/Articles/four-ways-to-achieve-pricing-excellence-in-retail-marketplaces.pdf",
+            "modified_time": "2024-12-08T22:34:51.000Z",
+            "parent_path": "Articles"
+        },
+        "f51496cb8dc9c8418d002540179bac79": {
+            "file_id": "177GAjqOS2ubdsbHN7D5V_cuRsWWQK-PT",
+            "gcp_path": "Revology RAG LLM/Articles/Pricing_in_retail_setting_strategy.pdf",
+            "modified_time": "2024-12-08T22:34:40.000Z",
+            "parent_path": "Articles"
+        },
+        "bb49a56bb20d2a021269d49f34482f15": {
+            "file_id": "1hgz78b8Y2leUBjMDgDFFbxbi2CiAIvLz",
+            "gcp_path": "Revology RAG LLM/Articles/the-dos-and-donts-of-dynamic-pricing-in-retail (1).pdf",
+            "modified_time": "2024-12-08T22:34:32.000Z",
+            "parent_path": "Articles"
+        },
+        "bb7bec378221f29491f29c545475e867": {
+            "file_id": "1BDiJnsrIbaKtVe1uiKIK2K0ibR0RX5hQ",
+            "gcp_path": "Revology RAG LLM/Articles/Marketing_Mix_Modeling_Basics.docx",
+            "modified_time": "2024-11-11T12:09:24.000Z",
+            "parent_path": "Articles"
+        },
+        "b727216cb27183ff3e1b16720af3a80e": {
+            "file_id": "1AO3aQfaYjadFVV_BQVSjPIa1lbWIQUzT",
+            "gcp_path": "Revology RAG LLM/Articles/Keeping Customers Longer - Building Real-Time Retention Optimization Capabilities.docx",
+            "modified_time": "2024-08-19T11:38:39.000Z",
+            "parent_path": "Articles"
+        },
+        "883cc549369b753d9822cf0de5f854a1": {
+            "file_id": "1gDf4lXe1t2iR41kFTx3I6yUuDnzSxw24",
+            "gcp_path": "Revology RAG LLM/Articles/How to Accelerate Your Commercial Teams_ Efforts with AI Tools.docx",
+            "modified_time": "2024-07-15T09:07:56.000Z",
+            "parent_path": "Articles"
+        },
+        "c6a2bc15c79b7d5d553498364bcd2dfc": {
+            "file_id": "1qRIMUMkrhelXUL6Bo8lMClY7tJnGW1w0",
+            "gcp_path": "Revology RAG LLM/Articles/Revenue Growth Analytics _ Management_ More than just Pricing.docx",
+            "modified_time": "2024-07-09T14:57:18.000Z",
+            "parent_path": "Articles"
+        },
+        "61f7a088893df4397aab62a752ebf211": {
+            "file_id": "1_wZCwcwc92lXSHYSl7MQEQZoiFTMgHgH",
+            "gcp_path": "Revology RAG LLM/Articles/Building Insights Capabilities to Transform Sales _ Marketing for Manufacturers.docx",
+            "modified_time": "2024-07-01T10:59:51.000Z",
+            "parent_path": "Articles"
+        },
+        "002a8b648dafdfe3f3bf86587f08b64b": {
+            "file_id": "1FRDkYz-zYiXvEdyN84XPiT6k0YEls4Gx",
+            "gcp_path": "Revology RAG LLM/Articles/Sales and Analytics - Its a team sport - final.docx",
+            "modified_time": "2022-11-30T03:37:31.000Z",
+            "parent_path": "Articles"
+        },
+        "a15e86281e214ba9c6e873287f4d8854": {
+            "file_id": "1hyu7qXvjx9dKjLVPoBO1C9_5p--G_bZj",
+            "gcp_path": "Revology RAG LLM/Articles/Price Elasticity Art and Science.docx",
+            "modified_time": "2022-10-22T22:17:58.000Z",
+            "parent_path": "Articles"
+        },
+        "f33b7fb18e9bd3e92508960ad89b01e4": {
+            "file_id": "1H80ZK0c4lR_zQ0bxvEkQffdAJpCvwmOv",
+            "gcp_path": "Revology RAG LLM/Articles/Career Advice Data Scientists Part 1.docx",
+            "modified_time": "2022-10-21T14:11:29.000Z",
+            "parent_path": "Articles"
+        },
+        "05f02fb068c246f18fdd05f2f839bc05": {
+            "file_id": "1JoIqPiyrfOeWzi8xSXUxNUAI8mxBX35Z",
+            "gcp_path": "Revology RAG LLM/Articles/Career Advice from an Executive - Aspirations vs Reality Mismatch final.docx",
+            "modified_time": "2022-10-21T14:10:57.000Z",
+            "parent_path": "Articles"
+        },
+        "1bd90051442a5352479463d14af49a7f": {
+            "file_id": "1v0wqQT89_KrtNYH8IpRrajUk-aikWD78",
+            "gcp_path": "Revology RAG LLM/Articles/Dynamic Pricing Blueprint.docx",
+            "modified_time": "2022-06-08T19:31:21.000Z",
+            "parent_path": "Articles"
+        },
+        "c109751c32b3c34c1e1d07eac0a31488": {
+            "file_id": "1zRpDokYPFAzwsGLMjtS5ypGoyb4pd0T_",
+            "gcp_path": "Revology RAG LLM/Articles/B2B Pricing Dashboard Example 060122.docx",
+            "modified_time": "2022-06-01T13:37:53.000Z",
+            "parent_path": "Articles"
+        },
+        "63bc79b4f155fc64e4e9b0ee3fecaa67": {
+            "file_id": "1K8TgMTGOIWY0pnhgYujSVLEHHgLm9UHK",
+            "gcp_path": "Revology RAG LLM/Articles/Clearance Pricing Made Simple.docx",
+            "modified_time": "2022-05-26T14:30:25.000Z",
+            "parent_path": "Articles"
+        },
+        "fe68d88975f2495bbc71f5492d6cd0e7": {
+            "file_id": "1hZFQYPpENB7bXdIqmeoxoz-DzudK3nCE",
+            "gcp_path": "Revology RAG LLM/Articles/Fixing your CRM data should be a top priority v3.docx",
+            "modified_time": "2022-05-23T21:32:38.000Z",
+            "parent_path": "Articles"
+        },
+        "6aa497034acfdbefe493707664189ece": {
+            "file_id": "18HJhpXph5Ilslnx8CtABkXS6twJB5npa",
+            "gcp_path": "Revology RAG LLM/Articles/Fixing your CRM data should be a top priority.docx",
+            "modified_time": "2022-05-23T20:46:59.000Z",
+            "parent_path": "Articles"
+        },
+        "046d8468ef3952a7462301781cd13fa4": {
+            "file_id": "1gTnEqo65xeQlt6hJH3cnr9xj2zj5aE-G",
+            "gcp_path": "Revology RAG LLM/Articles/Fixing your CRM data should be a top priority v2.docx",
+            "modified_time": "2022-05-23T20:44:15.000Z",
+            "parent_path": "Articles"
+        },
+        "d8b4d8eb4cc941cf738cd795b9c5a5f4": {
+            "file_id": "19xSRBLZh7uP9OqoakdI85u5rHJnxrf7P",
+            "gcp_path": "Revology RAG LLM/Articles/Decomposing Your Margin Performance.docx",
+            "modified_time": "2022-04-08T02:37:25.000Z",
+            "parent_path": "Articles"
+        },
+        "2b38b45869a6a5baf66650ea9f71569f": {
+            "file_id": "1ldsnuy7HOZ1pW8gHI27ZUPF6dzK2-Av9",
+            "gcp_path": "Revology RAG LLM/Articles/Monetizing Your Data with Operational Improvements.docx",
+            "modified_time": "2022-03-09T19:48:22.000Z",
+            "parent_path": "Articles"
+        },
+        "434d89fc2390f746ba583c30d3ea57f6": {
+            "file_id": "1xgaZruB9xcf6BhlLEc9_5k4n-g_XDPJH",
+            "gcp_path": "Revology RAG LLM/Articles/Building Impactful Analytics Teams final.docx",
+            "modified_time": "2022-03-01T18:47:14.000Z",
+            "parent_path": "Articles"
+        },
+        "0af583f6c8c44a0ae1039bf0a365e47b": {
+            "file_id": "1VRwWwz-BBdv320uLmGMJdAkLS1CVNEi4",
+            "gcp_path": "Revology RAG LLM/Client SOWs and Engagement Options/Seagate_US_B2C_Engagement_Preview (1).pdf",
+            "modified_time": "2024-11-26T23:34:06.000Z",
+            "parent_path": "Client SOWs and Engagement Options"
+        },
+        "ce2c25eda7bd50bda0244a3ee5dd1bc5": {
+            "file_id": "1IstIO0zgS0bv1rL-Oefdeqj0wVd531oE",
+            "gcp_path": "Revology RAG LLM/Client SOWs and Engagement Options/Non-Crop SPIN Platform Consulting Agreement.pdf",
+            "modified_time": "2024-10-15T12:44:10.000Z",
+            "parent_path": "Client SOWs and Engagement Options"
+        },
+        "df4627622209169c26b5ecd8c01ca2a4": {
+            "file_id": "1jTA2GDMTZeC1EFd9mjVZZUgP5lS_mCT2",
+            "gcp_path": "Revology RAG LLM/Client SOWs and Engagement Options/AMVAC US Crop SPIN Managed Services - Signed.pdf",
+            "modified_time": "2024-09-23T15:01:52.000Z",
+            "parent_path": "Client SOWs and Engagement Options"
+        },
+        "3a784f9ef56dfb8ff5afa9c213d76646": {
+            "file_id": "1WoF4yZM-o6YwpFZSJnBAwj5q83x5F3JK",
+            "gcp_path": "Revology RAG LLM/Client SOWs and Engagement Options/Maple Hill SOW Proposal Sep 2024 - FINAL v2.pdf",
+            "modified_time": "2024-09-20T18:54:07.000Z",
+            "parent_path": "Client SOWs and Engagement Options"
+        },
+        "e042e7a9859097d630d3fe196b98e4d3": {
+            "file_id": "1tdNuvtskc_0zW8RihnFcTLkq4vKKSluQ",
+            "gcp_path": "Revology RAG LLM/Client SOWs and Engagement Options/AMVAC Phase 2 - NonCrop.pdf",
+            "modified_time": "2024-08-01T19:15:20.000Z",
+            "parent_path": "Client SOWs and Engagement Options"
+        },
+        "50e23dd930cf6c458eb2d264503fb41f": {
+            "file_id": "1OxKmcNtuPiNO3Sb6xCl22q99WmN6j8ef",
+            "gcp_path": "Revology RAG LLM/Client SOWs and Engagement Options/Project Operating Agreement - Amvac - Rudy.docx",
+            "modified_time": "2024-03-06T02:04:09.000Z",
+            "parent_path": "Client SOWs and Engagement Options"
+        },
+        "ecd1b734e13da22ddae50585992cfe5a": {
+            "file_id": "1tZ7dLSXAx7gzRN68bhJQwXSyuj5FyPkD",
+            "gcp_path": "Revology RAG LLM/Client SOWs and Engagement Options/Project Operating Agreement - Amvac - Lukas.docx",
+            "modified_time": "2024-03-06T01:59:11.000Z",
+            "parent_path": "Client SOWs and Engagement Options"
+        },
+        "177c32afe5308c6625d40648dd11764f": {
+            "file_id": "1nxTVTLLs02NqUXeAjzG9wHMB9uvS0dms",
+            "gcp_path": "Revology RAG LLM/Client SOWs and Engagement Options/RA AMVAC Consulting Proposal Final.pdf",
+            "modified_time": "2024-02-29T16:54:11.000Z",
+            "parent_path": "Client SOWs and Engagement Options"
+        },
+        "003357c9ce51cbee3ee06dbb4f756d81": {
+            "file_id": "1SjGS2B_YfFJbLOvPCCTLJLI_cgntdxC3",
+            "gcp_path": "Revology RAG LLM/Client SOWs and Engagement Options/Revenue Growth Analytics & Management Consulting Proposal v122823 - signed.pdf",
+            "modified_time": "2024-02-26T20:43:03.000Z",
+            "parent_path": "Client SOWs and Engagement Options"
+        },
+        "d8a86621fc16d07d6e6b22b9721dcc83": {
+            "file_id": "1I5eyplhJes4ro3QtG2Siq1fvbklXzCMu",
+            "gcp_path": "Revology RAG LLM/Relevant Codes/Maple Hill Price Value Mapping Code Updated.ipynb",
+            "modified_time": "2024-11-26T21:35:12.744Z",
+            "parent_path": "Relevant Codes"
+        },
+        "f3cbf29872d8244447c6294d780135a2": {
+            "file_id": "1R0VNybcLR9PrXC8z4Q-Zd0t_4RiyaC5X",
+            "gcp_path": "Revology RAG LLM/Relevant Codes/Parts Elasticities for Tire and Automotive Retail.ipynb",
+            "modified_time": "2024-11-26T19:59:35.503Z",
+            "parent_path": "Relevant Codes"
+        },
+        "840d63c2d78b1f61e7b18de24d438e7d": {
+            "file_id": "1TlHWQf_3ZSFitEhyd2VlcUCId9cMjlm7",
+            "gcp_path": "Revology RAG LLM/Relevant Codes/Tires Elasticities for Tire and Automotive Retail.ipynb",
+            "modified_time": "2024-11-26T19:59:25.186Z",
+            "parent_path": "Relevant Codes"
+        },
+        "323349b4ec8707119d9158a6fe0dde28": {
+            "file_id": "1QarEZIoi5IOOGTi2YJQjwXL7xRQQ3zBy",
+            "gcp_path": "Revology RAG LLM/Relevant Codes/Tire Cross Elasticity Code for Tire and Automotive Retail.ipynb",
+            "modified_time": "2024-11-26T19:59:12.853Z",
+            "parent_path": "Relevant Codes"
+        },
+        "456f3879ba8ee8a3f01566c1c80b1d29": {
+            "file_id": "1vE0_Y5PRDV_dWPljs6BEXIJIhvvRlHjZ",
+            "gcp_path": "Revology RAG LLM/Relevant Codes/Price Value Mapping Code.ipynb",
+            "modified_time": "2024-11-26T19:57:13.006Z",
+            "parent_path": "Relevant Codes"
+        },
+        "eb545a6d90a7adf11d3e0267e9df18fd": {
+            "file_id": "1fWq7zlcmR2DhL7InAXDqUEaX3AtX2jC8",
+            "gcp_path": "Revology RAG LLM/Relevant Codes/Price Elasticity ElasticNet Code.ipynb",
+            "modified_time": "2024-11-26T19:56:42.726Z",
+            "parent_path": "Relevant Codes"
+        },
+        "3abf9517b6f8241ed4705049abdc56d6": {
+            "file_id": "1tUvQIVmFa2uGLZpAC1L2yBFiWd_bVf5Y",
+            "gcp_path": "Revology RAG LLM/Relevant Codes/Milk Elasticity Double ML Model - Walmart.ipynb",
+            "modified_time": "2024-11-26T19:56:21.443Z",
+            "parent_path": "Relevant Codes"
+        },
+        "56cfe976f2db62248dfd245e087ff9f2": {
+            "file_id": "1eFG-j2Fj7TSNgzzDWUdnExdSs0Ef6TYI",
+            "gcp_path": "Revology RAG LLM/Relevant Codes/Milk Elasticity Double ML Model -  All Retailers.ipynb",
+            "modified_time": "2024-11-26T19:56:06.293Z",
+            "parent_path": "Relevant Codes"
+        },
+        "eb8ef8943d3629007cd9a1095cf60731": {
+            "file_id": "1CoH8iUD0lBd1o_6VzBkelyPH9rWR5y1E",
+            "gcp_path": "Revology RAG LLM/Relevant Codes/Double ML Data Processing Code.ipynb",
+            "modified_time": "2024-11-26T19:55:53.158Z",
+            "parent_path": "Relevant Codes"
+        },
+        "1faaa8f85765b133a3edb22f8ad92e9d": {
+            "file_id": "1cmIePjwP7xcunaaQlkoB_8fbH_dpQRY5",
+            "gcp_path": "Revology RAG LLM/Relevant Codes/Double ML Demeaned Log Log Elasticity Modeling.ipynb",
+            "modified_time": "2024-11-26T19:55:44.600Z",
+            "parent_path": "Relevant Codes"
+        },
+        "26e4198f0c64d95e5a501d47f562d42f": {
+            "file_id": "1zDv148yn9UPpWJJAWL91l5v6LR_jG-9s",
+            "gcp_path": "Revology RAG LLM/Relevant Codes/Double Machine Learning Elasticity Modeling.ipynb",
+            "modified_time": "2024-11-26T19:55:33.029Z",
+            "parent_path": "Relevant Codes"
+        },
+        "ddf1acf986dd978ceaad00fe38dc6384": {
+            "file_id": "1_tdsMHNWdHHFxyrXHn6A3YU4kTOiI_TP",
+            "gcp_path": "Revology RAG LLM/Relevant Codes/Sample Marketing Mix Mdeling.R",
+            "modified_time": "2024-11-26T19:54:56.672Z",
+            "parent_path": "Relevant Codes"
+        },
+        "8e5e37dba46a9dcdda6fe7c9131d50ac": {
+            "file_id": "1jbhZBvugg-yZ9Ts6-bFvlHu8E7H2aM7J",
+            "gcp_path": "Revology RAG LLM/Relevant Codes/Price-Cost-Volume-Mix Analysis code.R",
+            "modified_time": "2024-11-26T19:54:21.020Z",
+            "parent_path": "Relevant Codes"
+        },
+        "2c07a3aed5404d57ccbf38dd256daac0": {
+            "file_id": "1VYHSM6dRSxLOZGgh_2F3ViQxDsJ1_3PV",
+            "gcp_path": "Revology RAG LLM/Relevant Codes/B2B Price Elasticity Code.R",
+            "modified_time": "2024-11-26T19:53:48.750Z",
+            "parent_path": "Relevant Codes"
+        },
+        "f28b84615dfd5ff37adf4e8e668bef12": {
+            "file_id": "1vWnMcwvZUQIZfPAaJhqzETdCHzZJ60Hh",
+            "gcp_path": "Revology RAG LLM/Relevant Codes/Maple Hill Price Value Mapping Code.ipynb",
+            "modified_time": "2024-11-26T19:51:14.070Z",
+            "parent_path": "Relevant Codes"
+        },
+        "77599ceb70d3ec3d62ac31b7676f31ca": {
+            "file_id": "1c4Bnzc43HQjq-z7KJCVgn16iRIj-iBeM",
+            "gcp_path": "Revology RAG LLM/Relevant Codes/Market Basket Analysis.R",
+            "modified_time": "2023-03-16T23:23:01.000Z",
+            "parent_path": "Relevant Codes"
+        },
+        "c94f80d7dd53795bd36ee5896e06f374": {
+            "file_id": "1mxg9tRsy--4gkt1NYsio2uwaEofmmVwG",
+            "gcp_path": "Revology RAG LLM/Whitepapers/Optimizing Profit Margins in Auto Repair_ Smart Pricing and Effective Discounting .docx",
+            "modified_time": "2024-07-26T14:22:57.000Z",
+            "parent_path": "Whitepapers"
+        },
+        "35f38fa870bd71eb98173382b4a86456": {
+            "file_id": "1VBGKMLs04ht59tbstf8MVsLXOJ8daE9X",
+            "gcp_path": "Revology RAG LLM/Books/eBook_SeedStagePricing_2017-01.pdf",
+            "modified_time": "2024-12-01T18:39:44.000Z",
+            "parent_path": "Books"
+        },
+        "23a976c2c1b0f2646040ca2ad61d2bb6": {
+            "file_id": "1bboihYO5bzX9iKK4L6mtyi1O7bQBhEsz",
+            "gcp_path": "Revology RAG LLM/Books/Mastering-SaaS-Pricing-ebook.pdf",
+            "modified_time": "2024-12-01T18:39:16.000Z",
+            "parent_path": "Books"
+        },
+        "ecb697eb6eeb6cff28d758ed66de0063": {
+            "file_id": "1PyUTkHir4AjSs72O2YcggupkS_ROZUVS",
+            "gcp_path": "Revology RAG LLM/Books/PI-Anatomy-of-SaaS-Pricing-Strategy.pdf",
+            "modified_time": "2024-12-01T18:38:13.000Z",
+            "parent_path": "Books"
+        },
+        "bbfa12ed2ca32fcb49e998828584be07": {
+            "file_id": "1Apcw81Acu3iozjZB6AvVJeN51fmddZwZ",
+            "gcp_path": "Revology RAG LLM/Books/Revology RAG LLM Requirements (2).docx",
+            "modified_time": "2024-12-23T07:47:32.000Z",
+            "parent_path": "Books"
+        },
+        "3859079f8a527b623765014769ad9873": {
+            "file_id": "18yyijra1_Kft9kVFJwWAA65uPtyYBBbJ",
+            "gcp_path": "Revology RAG LLM/Whitepapers/Revology RAG LLM Requirements (2).docx",
+            "modified_time": "2024-12-23T07:47:32.000Z",
+            "parent_path": "Whitepapers"
+        },
+        "7452fd09a14941e6aa07b66f41d824f0": {
+            "file_id": "1k5Hd0yaCqbbPveA2Gsi3XK6a2hiq-89h",
+            "gcp_path": "Revology RAG LLM/Books/Power Pricing.pdf",
+            "modified_time": "2024-12-26T19:08:50.000Z",
+            "parent_path": "Books"
+        },
+        "f60f3365719ebe499f7cb48df842c6f7": {
+            "file_id": "1udbKoU7vKIc9e2XQ5dtBqq2OOkoTCYfG",
+            "gcp_path": "Revology RAG LLM/Books/Pricing and Profitability Management.pdf",
+            "modified_time": "2024-12-26T17:25:47.000Z",
+            "parent_path": "Books"
+        },
+        "283e756b7a635daa8ba1335ed4186041": {
+            "file_id": "1SDH3CelmpkY16MB-RCSvsY9yOy6-7l_b",
+            "gcp_path": "Revology RAG LLM/Client SOWs and Engagement Options/Vallourec Engagements v121624.pdf",
+            "modified_time": "2025-01-05T23:56:51.257Z",
+            "parent_path": "Client SOWs and Engagement Options"
+        },
+        "5595b9d4eb98cf5c31604e51aac9c509": {
+            "file_id": "1XTiacBuSEA9yhWsc-IZ3CYnqde6NLIWx",
+            "gcp_path": "Revology RAG LLM/Client SOWs and Engagement Options/Hoya Engagement Preview.pdf",
+            "modified_time": "2025-01-05T23:50:39.000Z",
+            "parent_path": "Client SOWs and Engagement Options"
+        },
+        "47a3b2b2daee8745cf3de8a275cfc1ca": {
+            "file_id": "1MSkh0xEDZ9YrLRglMeWGXyxvvsx-J0lg",
+            "gcp_path": "Revology RAG LLM/Client SOWs and Engagement Options/Seagate Engagement Preview.pdf",
+            "modified_time": "2025-01-05T23:50:08.000Z",
+            "parent_path": "Client SOWs and Engagement Options"
+        }
+    },
+    "last_sync_time": 1736407427,
+    "processed_folders": []
+}
